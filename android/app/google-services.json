@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "712904552690",
+    "project_id": "nomadscric",
+    "storage_bucket": "nomadscric.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712904552690:android:943b79e97c88c844f2606b",
+        "android_client_info": {
+          "package_name": "com.example.nomadscric"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBolCaMNP_l1Dw41a5klHp8ag1OcpzY8BM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
